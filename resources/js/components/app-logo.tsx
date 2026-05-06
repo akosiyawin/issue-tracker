@@ -1,0 +1,17 @@
+import AppLogoIcon from '@/components/app-logo-icon';
+
+export default function AppLogo() {
+    return (
+        <>
+            <div className="flex aspect-square size-8 items-center justify-center rounded-md bg-sidebar-primary text-sidebar-primary-foreground">
+                <AppLogoIcon className="size-4" />
+            </div>
+            <div className="ml-1 grid flex-1 text-left text-sm leading-tight">
+                <span className="truncate font-semibold">Triage by Darwin</span>
+                <span className="truncate text-[11px] text-muted-foreground">
+                    Issue intake & smart summary
+                </span>
+            </div>
+        </>
+    );
+}
