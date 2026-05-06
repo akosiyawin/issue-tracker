@@ -2,7 +2,7 @@
 
 A Laravel + Inertia + React app that intakes support/ops issues, stores them, and turns each one into a one-line summary plus a suggested next action — using an LLM if configured, and a deterministic rule engine otherwise.
 
-Built against `requirements.md`.
+![Preview](./preview.png)
 
 ---
 
